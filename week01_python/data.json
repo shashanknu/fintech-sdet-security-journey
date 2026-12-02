@@ -9,5 +9,6 @@
   {"tx_id": "T009", "amount": true,     "currency": "INR", "status": "SUCCESS"},
   {"tx_id": "T010", "amount": 49999.99, "currency": "INR", "status": "SUCCESS"},
   {"tx_id": "T011", "amount": 50000.00, "currency": "INR", "status": "SUCCESS"},
+  {"amount": 100.00, "currency": "INR", "status": "SUCCESS"},
   {"tx_id": "T012", "amount": 50000.01, "currency": "INR", "status": "SUCCESS"}
 ]

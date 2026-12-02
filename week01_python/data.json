@@ -1,0 +1,13 @@
+[
+  {"tx_id": "T001", "amount": 1500.00,  "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T002", "amount": 75000.00, "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T003", "amount": 200.00,   "currency": "USD", "status": "FAILED"},
+  {"tx_id": "T004", "amount": 0,        "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T005", "amount": -500.00,  "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T006", "amount": "900",    "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T007", "currency": "INR",  "status": "SUCCESS"},
+  {"tx_id": "T009", "amount": true,     "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T010", "amount": 49999.99, "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T011", "amount": 50000.00, "currency": "INR", "status": "SUCCESS"},
+  {"tx_id": "T012", "amount": 50000.01, "currency": "INR", "status": "SUCCESS"}
+]
